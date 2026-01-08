@@ -1,0 +1,32 @@
+nav{
+<button>&nbsp;</button>
+}
+header{
+Background-color:maroon;
+color: white; 
+text-decoration :double;
+border-radius:8px;
+margin-top:50p;
+cell-padding:20px;
+width:1400px;
+height:68px;
+font-size:29px;
+}
+main{
+cell-padding:20px;
+width:800px;
+height:400px;
+margin:25px;
+}
+footer{
+Background-color:grey;
+color: black; 
+text-decoration :double;
+border-radius:8px;
+cell-padding:20px;
+width:1400px;
+height:60px;
+}
+
+
+
